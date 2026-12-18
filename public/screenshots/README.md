@@ -1,14 +1,15 @@
-# Capturas Reales del Portafolio — Costas TECH
+# Capturas Anonimizadas del Portafolio — Costas TECH
 
-Coloca en esta carpeta (`public/screenshots/`) las capturas reales (formato `.png`, `.webp` o `.jpg`, proporción recomendada `16:10` o `16:9`, ej. `1600x1000 px`) de cada uno de los 8 sistemas implementados usando los siguientes nombres de archivo:
+Coloca en esta carpeta (`public/screenshots/`) las capturas de interfaz (con datos de prueba / sin logotipos ni razones sociales de clientes) en formato `.png`, `.webp` o `.jpg` (proporción recomendada `16:10`, ej. `1600x1000 px`):
 
-1. `01-autoventas.png` — Sistema de Gestión para Autoventas y Concesionarias
-2. `02-talleres.png` — Sistema de Gestión para Talleres Automotrices
-3. `03-odontologia.png` — Sistema de Gestión para Clínicas Odontológicas
-4. `04-educacion.png` — Plataforma Integral para Unidades Educativas
-5. `05-importadoras.png` — Sistema POS e Inventario para Importadoras
-6. `06-legales.png` — Software de Gestión para Firmas Legales
-7. `07-spa-estetica.png` — Sistema de Gestión para Spa y Centros Estéticos
-8. `08-contables.png` — Sistema de Gestión para Empresas Contables
+1. `01-autoventas.png` — ERP Automotriz, CRM y Catálogo para Autoventas y Concesionarias (`SYS-01`)
+2. `02-talleres.png` — Sistema ERP para Talleres Automotrices y Atención a Aseguradoras (`SYS-02`)
+3. `03-odontologia.png` — Plataforma Clínica y Administrativa para Centros Odontológicos (`SYS-03`)
+4. `04-consultorio-medico.png` — Sistema Clínico para Consultorios Médicos y Salud Mental CIE-10 (`SYS-04`)
+5. `05-spa-estetica.png` — Sistema Integral POS, Reservas y Fichas para Spa y Estética (`SYS-05`)
+6. `06-educacion.png` — Plataforma ERP Integral para Unidades Educativas y Colegios (`SYS-06`)
+7. `07-distribucion-inventario.png` — ERP Comercial, Distribución Multi-Sucursal y Control de Inventarios (`SYS-07`)
+8. `08-firma-legal.png` — ERP Jurídico, Cómputo Procesal y Portal para Firmas de Abogados (`SYS-08`)
+9. `09-contable-multiempresa.png` — Plataforma SaaS Multi-Empresa para Estudios y Firmas Contables (`SYS-09`)
 
-El componente `SystemPreviewFrame` detecta automáticamente cuando la captura está disponible y la renderiza dentro del marco de aplicación con nitidez retina; si el archivo aún no existe, muestra automáticamente una previsualización arquitectónica limpia de la interfaz del sistema correspondiente.
+El componente `SystemPreviewFrame` detecta automáticamente cuando cada captura está disponible y la renderiza dentro del marco de aplicación; si el archivo aún no existe, muestra la previsualización arquitectónica del sistema correspondiente.

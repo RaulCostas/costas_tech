@@ -23,15 +23,16 @@ npm.cmd run build
 npm.cmd run preview
 ```
 
-## Cómo insertar las capturas reales de los 8 sistemas
+## Cómo insertar las capturas reales de los 9 sistemas
 
-Coloca tus imágenes en `public/screenshots/` con los siguientes nombres (el marco `16:10` de cada tarjeta las detectará y mostrará automáticamente):
+Coloca tus imágenes (anonimizadas / con datos de demostración) en `public/screenshots/` con los siguientes nombres (el marco `16:10` de cada tarjeta las detectará y mostrará automáticamente):
 
 1. `public/screenshots/01-autoventas.png`
 2. `public/screenshots/02-talleres.png`
 3. `public/screenshots/03-odontologia.png`
-4. `public/screenshots/04-educacion.png`
-5. `public/screenshots/05-importadoras.png`
-6. `public/screenshots/06-legales.png`
-7. `public/screenshots/07-spa-estetica.png`
-8. `public/screenshots/08-contables.png`
+4. `public/screenshots/04-consultorio-medico.png`
+5. `public/screenshots/05-spa-estetica.png`
+6. `public/screenshots/06-educacion.png`
+7. `public/screenshots/07-distribucion-inventario.png`
+8. `public/screenshots/08-firma-legal.png`
+9. `public/screenshots/09-contable-multiempresa.png`

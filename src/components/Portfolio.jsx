@@ -3,6 +3,7 @@ import {
   Car,
   Wrench,
   Stethoscope,
+  Brain,
   GraduationCap,
   Boxes,
   Scale,
@@ -11,6 +12,7 @@ import {
   Check,
   ArrowRight,
   Code2,
+  ShieldCheck,
   X,
 } from 'lucide-react';
 import {
@@ -24,6 +26,7 @@ const ICON_MAP = {
   Car,
   Wrench,
   Stethoscope,
+  Brain,
   GraduationCap,
   Boxes,
   Scale,
@@ -62,6 +65,12 @@ export default function Portfolio({ lang, t, onSelectSystem }) {
           <p className="text-base sm:text-lg text-slate-600 leading-relaxed">
             {t.portfolio.subtitle}
           </p>
+          <div className="pt-1">
+            <span className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-lg bg-white border border-slate-200 text-xs font-medium text-slate-600 shadow-2xs">
+              <ShieldCheck className="w-3.5 h-3.5 text-[#0088A8] shrink-0" />
+              <span>{t.portfolio.confidentialNote}</span>
+            </span>
+          </div>
         </div>
 
         {/* Interactive Category Filter Tabs */}
@@ -101,7 +110,7 @@ export default function Portfolio({ lang, t, onSelectSystem }) {
           })}
         </div>
 
-        {/* Portfolio Systems Grid */}
+        {/* Portfolio Systems Grid (3x3 Desktop Layout for 9 Production Systems) */}
         <div className="mt-10 sm:mt-12 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7">
           {filteredSystems.map((system) => {
             const IconComponent = ICON_MAP[system.icon] || Code2;
@@ -124,7 +133,7 @@ export default function Portfolio({ lang, t, onSelectSystem }) {
                 {/* Card Body */}
                 <div className="p-6 flex-1 flex flex-col justify-between space-y-6">
                   <div className="space-y-3.5">
-                    {/* Technical Icon + Category Badge */}
+                    {/* Technical Icon + Category Badge + Code */}
                     <div className="flex items-center justify-between gap-2">
                       <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md bg-slate-100 text-[#0B192C] font-mono text-xs font-semibold">
                         <IconComponent className="w-3.5 h-3.5 text-[#0088A8]" />
@@ -134,6 +143,14 @@ export default function Portfolio({ lang, t, onSelectSystem }) {
                         {system.code}
                       </span>
                     </div>
+
+                    {/* Anonymized Real Production Case Badge */}
+                    {content.deploymentBadge && (
+                      <div className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md bg-emerald-50 border border-emerald-200/80 text-[11px] font-semibold text-emerald-800">
+                        <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 shrink-0" />
+                        <span className="truncate">{content.deploymentBadge}</span>
+                      </div>
+                    )}
 
                     {/* Title */}
                     <h3 className="text-xl font-bold text-[#0B192C] leading-snug group-hover:text-[#0F233D]">
@@ -235,13 +252,21 @@ export default function Portfolio({ lang, t, onSelectSystem }) {
             />
             <div className="p-6 sm:p-7 space-y-5">
               <div className="flex items-start justify-between gap-4">
-                <div>
-                  <span className="font-mono text-xs font-bold text-[#0088A8] uppercase">
-                    {inspectedSystem.code} • {inspectedSystem[lang].categoryLabel}
-                  </span>
+                <div className="space-y-1.5">
+                  <div className="flex flex-wrap items-center gap-2">
+                    <span className="font-mono text-xs font-bold text-[#0088A8] uppercase">
+                      {inspectedSystem.code} • {inspectedSystem[lang].categoryLabel}
+                    </span>
+                    {inspectedSystem[lang].deploymentBadge && (
+                      <span className="inline-flex items-center gap-1.5 px-2 py-0.5 rounded bg-emerald-50 border border-emerald-200 text-[11px] font-semibold text-emerald-800">
+                        <span className="w-1.5 h-1.5 rounded-full bg-emerald-500" />
+                        {inspectedSystem[lang].deploymentBadge}
+                      </span>
+                    )}
+                  </div>
                   <h3
                     id="modal-system-title"
-                    className="mt-1 text-xl sm:text-2xl font-extrabold text-[#0B192C]"
+                    className="text-xl sm:text-2xl font-extrabold text-[#0B192C]"
                   >
                     {inspectedSystem[lang].title}
                   </h3>
@@ -272,7 +297,10 @@ export default function Portfolio({ lang, t, onSelectSystem }) {
                 ))}
               </div>
 
-              <p className="text-xs text-slate-500 italic">{t.portfolio.modalTechNote}</p>
+              <p className="text-xs text-slate-500 italic flex items-center gap-1.5">
+                <ShieldCheck className="w-3.5 h-3.5 text-[#0088A8] shrink-0" />
+                <span>{t.portfolio.modalTechNote}</span>
+              </p>
 
               <div className="flex flex-col sm:flex-row items-stretch sm:items-center justify-end gap-3 pt-2 border-t border-slate-100">
                 <button

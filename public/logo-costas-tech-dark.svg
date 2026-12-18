@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 951 233" fill="none">
+  <!-- Official Costas TECH Isotipo: Thick Geometric C + Electric Cyan </> -->
+  <path
+    d="M 172.31 63.49 A 77 77 0 1 0 172.31 168.51"
+    stroke="#FFFFFF"
+    stroke-width="62"
+    stroke-linecap="butt"
+  />
+  <path
+    d="M 94 92 L 71 116 L 94 140"
+    stroke="#00D8FF"
+    stroke-width="11"
+    stroke-linecap="square"
+    stroke-linejoin="miter"
+  />
+  <path
+    d="M 122 88 L 110 144"
+    stroke="#00D8FF"
+    stroke-width="11"
+    stroke-linecap="square"
+  />
+  <path
+    d="M 138 92 L 161 116 L 138 140"
+    stroke="#00D8FF"
+    stroke-width="11"
+    stroke-linecap="square"
+    stroke-linejoin="miter"
+  />
+
+  <!-- Official Wordmark: Costas TECH -->
+  <text
+    x="268"
+    y="138"
+    font-family="'Plus Jakarta Sans', 'Inter', 'Segoe UI', Arial, sans-serif"
+    font-size="116"
+    letter-spacing="-0.01em"
+  >
+    <tspan fill="#FFFFFF" font-weight="800">Costas</tspan>
+    <tspan dx="24" fill="#00D8FF" font-weight="500">TECH</tspan>
+  </text>
+
+  <!-- Official Subtitle: SOFTWARE DEVELOPMENT -->
+  <text
+    x="606"
+    y="196"
+    text-anchor="middle"
+    fill="#8FAAC4"
+    font-family="'Plus Jakarta Sans', 'Inter', 'Segoe UI', Arial, sans-serif"
+    font-size="27"
+    font-weight="500"
+    letter-spacing="0.16em"
+  >
+    SOFTWARE DEVELOPMENT
+  </text>
+</svg>

@@ -1,0 +1,75 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --ct-bg-dark: #0B192C;
+    --ct-bg-card: #0F233D;
+    --ct-border-dark: #1E3A5F;
+    --ct-cyan: #00D8FF;
+    --ct-cyan-dark: #0099B8;
+    --ct-text-primary: #FFFFFF;
+    --ct-text-secondary: #A8C0D6;
+    --ct-text-muted: #5A6E82;
+    --ct-light-bg: #F8FAFC;
+    --ct-light-surface: #FFFFFF;
+  }
+
+  html {
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    scroll-behavior: smooth;
+    background-color: #0B192C;
+    color: #FFFFFF;
+  }
+
+  code, pre, .font-mono {
+    font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  }
+}
+
+/* Subtle engineering grid backgrounds */
+.bg-tech-grid-dark {
+  background-size: 36px 36px;
+  background-image:
+    linear-gradient(to right, rgba(30, 58, 95, 0.28) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(30, 58, 95, 0.28) 1px, transparent 1px);
+}
+
+.bg-tech-grid-light {
+  background-size: 36px 36px;
+  background-image:
+    linear-gradient(to right, rgba(15, 35, 61, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(15, 35, 61, 0.045) 1px, transparent 1px);
+}
+
+/* Glow & subtle cyan accents */
+.shadow-cyan-glow {
+  box-shadow: 0 0 28px -6px rgba(0, 216, 255, 0.42);
+}
+
+.shadow-cyan-glow-sm {
+  box-shadow: 0 0 18px -4px rgba(0, 216, 255, 0.32);
+}
+
+/* Smooth focus ring for accessibility */
+:focus-visible {
+  outline: 2px solid #00D8FF;
+  outline-offset: 2px;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #081322;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1E3A5F;
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #2B5284;
+}

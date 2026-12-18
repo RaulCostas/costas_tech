@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://costastech.com/sitemap.xml

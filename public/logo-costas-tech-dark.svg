@@ -1,55 +1,50 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 951 233" fill="none">
-  <!-- Official Costas TECH Isotipo: Thick Geometric C + Electric Cyan </> -->
-  <path
-    d="M 172.31 63.49 A 77 77 0 1 0 172.31 168.51"
-    stroke="#FFFFFF"
-    stroke-width="62"
-    stroke-linecap="butt"
-  />
-  <path
-    d="M 94 92 L 71 116 L 94 140"
-    stroke="#00D8FF"
-    stroke-width="11"
-    stroke-linecap="square"
-    stroke-linejoin="miter"
-  />
-  <path
-    d="M 122 88 L 110 144"
-    stroke="#00D8FF"
-    stroke-width="11"
-    stroke-linecap="square"
-  />
-  <path
-    d="M 138 92 L 161 116 L 138 140"
-    stroke="#00D8FF"
-    stroke-width="11"
-    stroke-linecap="square"
-    stroke-linejoin="miter"
-  />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 106" width="430" height="106" fill="none">
+  <defs>
+    <style>
+      .brand-costas {
+        font-family: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+        font-weight: 800;
+        font-size: 46px;
+        fill: #FFFFFF;
+        letter-spacing: -0.8px;
+      }
+      .brand-tech {
+        font-family: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+        font-weight: 700;
+        font-size: 46px;
+        fill: #00D8FF;
+        letter-spacing: 0.5px;
+      }
+      .brand-sub {
+        font-family: 'JetBrains Mono', 'Inter', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+        font-weight: 600;
+        font-size: 15px;
+        fill: #E2EEF8;
+        letter-spacing: 2.2px;
+      }
+    </style>
+  </defs>
 
-  <!-- Official Wordmark: Costas TECH -->
-  <text
-    x="268"
-    y="138"
-    font-family="'Plus Jakarta Sans', 'Inter', 'Segoe UI', Arial, sans-serif"
-    font-size="116"
-    letter-spacing="-0.01em"
-  >
-    <tspan fill="#FFFFFF" font-weight="800">Costas</tspan>
-    <tspan dx="24" fill="#00D8FF" font-weight="500">TECH</tspan>
-  </text>
+  <!-- Isotipo C + </> -->
+  <g transform="translate(8, 8)">
+    <!-- Arco C geométrico grueso -->
+    <path d="M 76.5 22.0 A 42 42 0 1 0 76.5 68.0 L 63.0 56.5 A 24.5 24.5 0 1 1 63.0 33.5 Z" fill="#FFFFFF"/>
+    <!-- Corchetes </> en cian eléctrico -->
+    <g stroke="#00D8FF" stroke-width="4.8" stroke-linecap="round" stroke-linejoin="round">
+      <!-- < -->
+      <polyline points="52,36 42,45 52,54" fill="none"/>
+      <!-- / -->
+      <line x1="63" y1="33.5" x2="56" y2="56.5"/>
+      <!-- > -->
+      <polyline points="67,36 77,45 67,54" fill="none"/>
+    </g>
+  </g>
 
-  <!-- Official Subtitle: SOFTWARE DEVELOPMENT -->
-  <text
-    x="606"
-    y="196"
-    text-anchor="middle"
-    fill="#8FAAC4"
-    font-family="'Plus Jakarta Sans', 'Inter', 'Segoe UI', Arial, sans-serif"
-    font-size="27"
-    font-weight="500"
-    letter-spacing="0.16em"
-  >
-    SOFTWARE DEVELOPMENT
-  </text>
+  <!-- Bloque tipográfico centrado -->
+  <g transform="translate(262, 0)">
+    <text x="0" y="56" text-anchor="middle">
+      <tspan class="brand-costas">Costas </tspan><tspan class="brand-tech">TECH</tspan>
+    </text>
+    <text x="0" y="84" text-anchor="middle" class="brand-sub">SOFTWARE DEVELOPMENT</text>
+  </g>
 </svg>
